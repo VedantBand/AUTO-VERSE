@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto-Verse | Luxury Car Showroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="la.css">
+  
+</head>
+
+<body>
+  <header class="hero" id="home">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+      <source src="showroom.mp4" type="video/mp4">
+    </video>
+    <div class="header">
+      <div class="logo">AUTO-VERSE</div>
+      <nav><a href="#home">HOME</a><a href="#cars">OUR CARS</a><a href="#compare">COMPARE</a><a
+          href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow">WELCOME TO AUTO-VERSE</p>
+      <h1>DRIVE YOUR<br><span>DREAMS.</span></h1>
+      <p>Discover a world of luxury</p><a class="btn" href="#cars">EXPLORE COLLECTION</a>
+    </div>
+  </header>
+  <main>
+    <section class="cars-section" id="cars">
+      <h2 class="section-title">Explore Our Luxury Cars</h2>
+      <p class="subtitle">Discover performance, elegance and power.</p>
+      <div class="car-grid">
+        <article class="car-card">
+          <div class="car-visual"><img src="car1.jpeg" alt="Ferrari"></div>
+          <div class="car-info">
+            <h3>Ferrari LaFerrari</h3>
+            <div class="spec-chips"><span>2 Seats</span><span>950 HP</span><span>350 km/h</span></div>
+            <hr>
+            <p>Italian engineering, breathtaking acceleration and an unmistakable supercar presence.</p>
+            <div class="price"><strong>₹5.01 Cr</strong> estimated price</div><a class="more" href="#ferrari-specs">VIEW
+              SPECIFICATIONS&nbsp; ↗</a>
+          </div>
+        </article>
+        <article class="car-card">
+          <div class="car-visual"><img src="car2.jpeg" alt="Mercedes Maybach"></div>
+          <div class="car-info">
+            <h3>Mercedes-Maybach</h3>
+            <div class="spec-chips"><span>4 Seats</span><span>496 HP</span><span>250 km/h</span></div>
+            <hr>
+            <p>Refined comfort, elegant craftsmanship and effortless luxury for every journey.</p>
+            <div class="price"><strong>₹3.72 Cr</strong> estimated price</div><a class="more"
+              href="#mercedes-specs">VIEW SPECIFICATIONS&nbsp; ↗</a>
+          </div>
+        </article>
+        <article class="car-card">
+          <div class="car-visual"><img src="car3.jpeg" alt="Range Rover Sport"></div>
+          <div class="car-info">
+            <h3>Range Rover Sport</h3>
+            <div class="spec-chips"><span>5 Seats</span><span>434 HP</span><span>225 km/h</span></div>
+            <hr>
+            <p>A confident blend of premium comfort, capability and contemporary SUV design.</p>
+            <div class="price"><strong>₹3.00 Cr</strong> estimated price</div><a class="more" href="#range-specs">VIEW
+              SPECIFICATIONS&nbsp; ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="spec-modal" id="ferrari-specs">
+      <article class="spec-card">
+        <div class="spec-photo"><img src="car1.jpeg" alt="Ferrari LaFerrari"></div>
+        <div class="spec-content">
+          <p class="spec-label">AUTO-VERSE / VEHICLE DETAILS</p>
+          <h2>Ferrari LaFerrari</h2>
+          <p>A high-performance hybrid supercar focused on speed, engineering and dramatic design.</p>
+          <div class="spec-list">
+            <div class="spec-item"><small>POWER</small><strong>950 HP*</strong></div>
+            <div class="spec-item"><small>SEATING</small><strong>2 Seats</strong></div>
+            <div class="spec-item"><small>TOP SPEED</small><strong>350 km/h*</strong></div>
+            <div class="spec-item"><small>DRIVETRAIN</small><strong>Hybrid</strong></div>
+          </div>
+          <div class="spec-price">₹5.01 Cr*</div><a class="close" href="#cars">CLOSE DETAILS</a>
+        </div>
+      </article>
+    </section>
+    <section class="spec-modal" id="mercedes-specs">
+      <article class="spec-card">
+        <div class="spec-photo"><img src="car2.jpeg" alt="Mercedes Maybach"></div>
+        <div class="spec-content">
+          <p class="spec-label">AUTO-VERSE / VEHICLE DETAILS</p>
+          <h2>Mercedes-Maybach</h2>
+          <p>Luxury-focused design with a quiet cabin, premium materials and smooth performance.</p>
+          <div class="spec-list">
+            <div class="spec-item"><small>POWER</small><strong>496 HP*</strong></div>
+            <div class="spec-item"><small>SEATING</small><strong>4 Seats</strong></div>
+            <div class="spec-item"><small>TOP SPEED</small><strong>250 km/h*</strong></div>
+            <div class="spec-item"><small>BODY STYLE</small><strong>Luxury Sedan</strong></div>
+          </div>
+          <div class="spec-price">₹3.72 Cr*</div><a class="close" href="#cars">CLOSE DETAILS</a>
+        </div>
+      </article>
+    </section>
+    <section class="spec-modal" id="range-specs">
+      <article class="spec-card">
+        <div class="spec-photo"><img src="car3.jpeg" alt="Range Rover Sport"></div>
+        <div class="spec-content">
+          <p class="spec-label">AUTO-VERSE / VEHICLE DETAILS</p>
+          <h2>Range Rover Sport</h2>
+          <p>A premium SUV combining confident road presence, comfort and all-terrain capability.</p>
+          <div class="spec-list">
+            <div class="spec-item"><small>POWER</small><strong>434 HP*</strong></div>
+            <div class="spec-item"><small>SEATING</small><strong>5 Seats</strong></div>
+            <div class="spec-item"><small>TOP SPEED</small><strong>225 km/h*</strong></div>
+            <div class="spec-item"><small>BODY STYLE</small><strong>Luxury SUV</strong></div>
+          </div>
+          <div class="spec-price">₹3.00 Cr*</div><a class="close" href="#cars">CLOSE DETAILS</a>
+        </div>
+      </article>
+    </section>
+    <section class="comparison" id="compare">
+      <p class="eyebrow">COMPARE YOUR CHOICE</p>
+      <h2>Compare Our Cars</h2>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Specification</th>
+            <th>LaFerrari</th>
+            <th>Maybach</th>
+            <th>Range Rover</th>
+          </tr>
+          <tr>
+            <td>Power</td>
+            <td>950 HP*</td>
+            <td>496 HP*</td>
+            <td>434 HP*</td>
+          </tr>
+          <tr>
+            <td>Seats</td>
+            <td>2</td>
+            <td>4</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Top speed</td>
+            <td>350 km/h*</td>
+            <td>250 km/h*</td>
+            <td>225 km/h*</td>
+          </tr>
+          <tr>
+            <td>Category</td>
+            <td>Supercar</td>
+            <td>Luxury sedan</td>
+            <td>Luxury SUV</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <p class="eyebrow">ABOUT US</p>
+      <p>Auto-Verse brings together premium automobiles.</p>
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>AUTO<span>VERSE</span></h2>
+    <p>Contact: info@autoverse.com</p>
+  </footer>
+</body>
+</html>
